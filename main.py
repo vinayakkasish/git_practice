@@ -1,2 +1,2 @@
-text = "Passionate Computer Science student specializing in Artificial Intelligence and Machine Learning, currently upskilling as an intern at Bridgeon. Experienced in developing machine learning models, building innovative technical projects, and exploring neural networks. Always eager to learn, collaborate, and solve real-world problems through AI."
+text = "Passionate Computer Science student specializing in Artificial Intelligence and Machine Learning, currently upskilling as an intern at Bridgeon. Experienced in developing machine learning models, building innovative technical projects, and exploring neural networks. Always eager to learn and solve real-world problems through AI."
 print(text)
