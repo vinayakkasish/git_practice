@@ -18,3 +18,6 @@ py about.py
 
 ## Author
 Vinayak K Asish
+
+## Learning Progress
+Currently learning Git and GitHub.
